@@ -1,0 +1,94 @@
+body {
+    background-color: #0b1d3a;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NASLOV */
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 34px;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+/* ADD INPUT + BUTTON */
+.input-area {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+input {
+    padding: 8px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+}
+
+.add-btn {
+    padding: 10px 20px;
+    background-color: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* BOARD */
+.board {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+/* KOLONE */
+.column {
+    width: 220px;
+    min-height: 400px;
+    padding: 10px;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.column h2 {
+    margin-bottom: 10px;
+}
+
+/* BOJE KOLONA */
+.todo {
+    background-color: #ff4d4d;
+}
+
+.inprogress {
+    background-color: #ffd633;
+}
+
+.done {
+    background-color: #4dff88;
+}
+
+.ivanareview {
+    background-color: orange;
+}
+
+.ivanatodo {
+    background-color: orange;
+}
+
+/* TASK KARTICA */
+.task {
+    background-color: #b3e5ff;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.column.drag-over {
+    outline: 3px dashed white;
+    transform: scale(1.05);
+}
